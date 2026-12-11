@@ -1,0 +1,8 @@
+{
+  "name": "Navbatchilik va Reja Paneli",
+  "description": "IIV bo‘limlari uchun smena jadvali, kunlik topshiriqlar nazorati va ichki tashkiliy eslatmalar boshqaruvi platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
